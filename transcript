@@ -1,0 +1,12 @@
+# Compile of xor_gate.v was successful.
+# Compile of testbench.v was successful.
+# 2 compiles, 0 failed with no errors.
+vsim work.testbench
+# vsim work.testbench 
+# Start time: 15:09:22 on Apr 20,2026
+# Loading work.testbench
+# Loading work.xor_gate
+run
+write format wave -window .main_pane.wave.interior.cs.body.pw.wf C:/Users/Estrid/Desktop/FPGA_demo/T09/demo1_xor/wave.do
+# End time: 15:10:19 on Apr 20,2026, Elapsed time: 0:00:57
+# Errors: 0, Warnings: 7
